@@ -4,4 +4,4 @@
 
 [Reading Material Class 02 : Quickstart Github Repository & Getting Started VS](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-02)
 
-[Reading Material Class 03: Introduction to Help Desk Support Roles]](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-03)
+[Reading Material Class 03: Introduction to Help Desk Support Roles](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-03)
