@@ -1,5 +1,5 @@
 
-# Quickstart GitHub- Reposirtory
+# Quickstart GitHub- Repository
 
 [Cheat-sheet for Syntax](https://www.markdownguide.org/cheat-sheet/)
  
