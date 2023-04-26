@@ -6,4 +6,4 @@
 
 [Reading Material Class 03: Introduction to Help Desk Support Roles](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-03)
 
-[Reading Material Class 04: How to Troubeshoot](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-04)
+[Reading Material Class 04: How to Troubleshoot](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-04)
