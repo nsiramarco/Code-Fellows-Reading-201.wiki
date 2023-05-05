@@ -17,3 +17,5 @@
 [Reading Material Class 08: Windows Registry](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-08)
 
 [Reading Material Class 09: SOP](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-09)
+
+[Reading Material Class 10: Veeam Backup Free Edition VM](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-10)
