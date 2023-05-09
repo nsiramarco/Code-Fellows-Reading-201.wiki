@@ -1,4 +1,4 @@
-[Reading Material Class 06: Windows Defender Security Center](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-06)[Reading Material Class 04](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-04)## Reading Material
+[Reading Material Class 06: Windows Defender Security Center](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-06)[Reading Material Class 04](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-04)
 
 [Reading Material Class 01: System Restore in Windows](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-01)
 
@@ -23,3 +23,5 @@
 [Reading Material Class 11: SSD Data Recovery](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-11)
 
 [Reading Material Class 12: pfSense: An Open-Source Firewall and Router Platform](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-12)
+
+[Reading Material Class 13: Cloud Virtualization with AWS](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-13)
