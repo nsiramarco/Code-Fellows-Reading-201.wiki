@@ -23,3 +23,5 @@
 [Reading Material Class 12: pfSense: An Open-Source Firewall and Router Platform](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-12)
 
 [Reading Material Class 13: Cloud Virtualization with AWS](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-13)
+
+[Reading Material Class 14: Malware Remediation Tools and Techniques](https://github.com/nsiramarco/Code-Fellows-Reading-201/wiki/Reading-Material-Ops201-Class-14)
